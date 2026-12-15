@@ -36,7 +36,7 @@
 
 ## 📌 Featured Projects
 
-### 🤖 Autonomous Mini-Sumo Robot — ESP32 / FreeRTOS / EKF / MQTT
+### 🤖 Autonomous Mini-Sumo Robot — ESP32 / FreeRTOS / EKF / MQTT / Custom PCB
 > Real-time embedded system built at UQTR
 
 - C++17 object-oriented architecture: 4 layers, 8 FreeRTOS tasks on dual-core ESP32
@@ -44,6 +44,7 @@
 - 6 interchangeable combat strategies driven by Lidar detection
 - JSON telemetry at 10 Hz via MQTT/WiFi → C# HMI with live PID tuning and remote control
 - Mosquitto broker deployed on Docker
+- **Custom 4-layer control board designed in Altium**, assembled on both sides by JLCPCB: ESP32-S3, 2 × DRV8213 motor drivers, LSM6DSV16X IMU (SPI), 6 ToF sensors via TCA9548A I2C mux, native USB-C — [hardware details](https://github.com/GOSONTrak/minisumo-robot/tree/main/hardware/pcb-v2)
 
 ### ⚙️ Synchronized FESTO Stations — Allen Bradley PLC *(UQTR)*
 - GRAFCET design, Allen Bradley programming (Studio 5000), inter-PLC communication via EtherNet/IP
